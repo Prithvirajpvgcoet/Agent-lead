@@ -1,0 +1,38 @@
+[
+  {
+    "file": "zillow/zhvi_city_condo.csv",
+    "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_condo_tier_0.33_0.67_sm_sa_month.csv",
+    "status": "existing",
+    "sha256": "2f8f457a4e1f05c88194d362c0316a7abed9727f1689d8d0d1763ec6f087a2c2",
+    "provenance_record": true
+  },
+  {
+    "file": "gazetteer/2024_gaz_place_48.txt",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_gaz_place_48.txt",
+    "status": "existing",
+    "sha256": "c6e72145ceec23cbdb8fc5df147ddcb498d7911f04333c24bec8f1a7d57b06c5",
+    "provenance_record": true
+  },
+  {
+    "file": "zillow/zhvi_city_all_homes.csv",
+    "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+    "status": "existing",
+    "sha256": "a70eecb3fb51187c51db4fb69c51941c8b9b1af53f805ef4101158004a90c83d",
+    "provenance_record": true
+  },
+  {
+    "file": "zillow/zhvi_city_single_family.csv",
+    "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+    "status": "existing",
+    "sha256": "73d508bbc1a2445cb6f5055cd491234cefc12604dfe4b82383690f4ad536b0fc",
+    "provenance_record": true
+  },
+  {
+    "file": "census/texas_places_commute.json",
+    "url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S0801_C01_009E,S0801_C01_009M,S0801_C01_046E,S0801_C01_046M&for=place:*&in=state:48",
+    "http_status": 200,
+    "content_type": "text/html",
+    "status": "failed",
+    "error": "Census returned an HTML response. Commute data is optional; use --skip-census to continue. No valid source was saved."
+  }
+]

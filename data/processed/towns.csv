@@ -1,0 +1,16 @@
+town_id,name,state,region,census_place_fips,latitude,longitude,zhvi_all,zhvi_single_family,zhvi_condo_coop,property_types,mean_commute_minutes,mean_commute_moe,public_transit_pct,public_transit_moe,tags,zillow_as_of,acs_vintage,gazetteer_vintage
+austin-tx,Austin,TX,Austin-Round Rock-San Marcos,4805000,30.298622,-97.754134,483245.29120212863,512812.3005367368,344861.23422079376,single-family|condo-coop,,,,,,2026-11-30,,2024
+round-rock-tx,Round Rock,TX,Austin-Round Rock-San Marcos,4863500,30.526146,-97.663532,385535.19919038034,390149.7809802725,289227.91216970695,single-family|condo-coop,,,,,,2026-11-30,,2024
+cedar-park-tx,Cedar Park,TX,Austin-Round Rock-San Marcos,4813552,30.510177,-97.818626,448180.3468896337,454171.1114973155,358855.40843799495,single-family|condo-coop,,,,,,2026-11-30,,2024
+pflugerville-tx,Pflugerville,TX,Austin-Round Rock-San Marcos,4857176,30.447765,-97.602116,353332.4926886093,355694.69531327084,286849.87975913566,single-family|condo-coop,,,,,,2026-11-30,,2024
+leander-tx,Leander,TX,Austin-Round Rock-San Marcos,4842016,30.574273,-97.861741,409526.13198619755,411519.1541129865,328796.55633312813,single-family|condo-coop,,,,,,2026-11-30,,2024
+georgetown-tx,Georgetown,TX,Austin-Round Rock-San Marcos,4829336,30.668136,-97.698744,412874.6587875162,416504.92518461874,274180.226776232,single-family|condo-coop,,,,,,2026-11-30,,2024
+hutto-tx,Hutto,TX,Austin-Round Rock-San Marcos,4835624,30.541624,-97.544249,319279.03354599414,319670.46494588896,,single-family,,,,,,2026-11-30,,2024
+taylor-tx,Taylor,TX,Austin-Round Rock-San Marcos,4871948,30.57203,-97.43038,271509.2942082872,271912.67486816057,,single-family,,,,,,2026-11-30,,2024
+liberty-hill-tx,Liberty Hill,TX,Austin-Round Rock-San Marcos,4842664,30.663377,-97.905506,471658.11578790523,471564.2243449483,,single-family,,,,,,2026-11-30,,2024
+lakeway-tx,Lakeway,TX,Austin-Round Rock-San Marcos,4840984,30.354982,-97.986269,721864.4809218055,778587.9359604446,436143.78309557395,single-family|condo-coop,,,,,,2026-11-30,,2024
+bee-cave-tx,Bee Cave,TX,Austin-Round Rock-San Marcos,4807156,30.307684,-97.962591,,,,,,,,,,,,2024
+kyle-tx,Kyle,TX,Austin-Round Rock-San Marcos,4839952,29.994118,-97.883322,286307.09737143444,286399.8816568234,,single-family,,,,,,2026-11-30,,2024
+buda-tx,Buda,TX,Austin-Round Rock-San Marcos,4811080,30.080402,-97.8557,340399.63620171056,342028.5109828845,,single-family,,,,,,2026-11-30,,2024
+san-marcos-tx,San Marcos,TX,Austin-Round Rock-San Marcos,4865600,29.87361,-97.936725,299222.66497385764,302522.59996353165,220427.64051453545,single-family|condo-coop,,,,,,2026-11-30,,2024
+bastrop-tx,Bastrop,TX,Austin-Round Rock-San Marcos,4805864,30.1111,-97.318152,338432.96045580064,338737.8804035946,,single-family,,,,,,2026-11-30,,2024

@@ -1,0 +1,232 @@
+{
+  "ready_for_full_guide": false,
+  "files": [
+    {
+      "file": "City_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+      "sha256": "bbce373790d534db86b18122b56e8e54c7902d7c46f4e27f9d7439812b6d4705",
+      "rows": 24172,
+      "latest_period": "2026-10-31",
+      "cities": {
+        "Austin": {
+          "region_id": "10221",
+          "value": 518889.255966184
+        },
+        "Round Rock": {
+          "region_id": "26857",
+          "value": 393970.5349633402
+        },
+        "Pflugerville": {
+          "region_id": "47080",
+          "value": 360467.906244188
+        },
+        "Georgetown": {
+          "region_id": "45417",
+          "value": 417827.58941757865
+        },
+        "Cedar Park": {
+          "region_id": "44504",
+          "value": 457497.25548116054
+        },
+        "San Marcos": {
+          "region_id": "40738",
+          "value": 306054.3759721291
+        },
+        "Leander": {
+          "region_id": "9602",
+          "value": 413740.32160001696
+        },
+        "Kyle": {
+          "region_id": "46076",
+          "value": 290560.92479463393
+        },
+        "Hutto": {
+          "region_id": "39088",
+          "value": 321541.9970719693
+        },
+        "Buda": {
+          "region_id": "16373",
+          "value": 345679.0180094346
+        },
+        "Bastrop": {
+          "region_id": "44051",
+          "value": 341643.72060059744
+        },
+        "Taylor": {
+          "region_id": "34243",
+          "value": 273960.92843400297
+        },
+        "Liberty Hill": {
+          "region_id": "32490",
+          "value": 470414.23743154434
+        },
+        "Lakeway": {
+          "region_id": "46137",
+          "value": 786430.3967721412
+        }
+      },
+      "missing_cities": [
+        "Bee Cave"
+      ],
+      "missing_latest_values": [],
+      "errors": []
+    },
+    {
+      "file": "City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "sha256": "47e2a4b81c31d0eb9f26198dcff7088bac493f904ee9388a3d428690296e4c9b",
+      "rows": 24197,
+      "latest_period": "2026-10-31",
+      "cities": {
+        "Austin": {
+          "region_id": "10221",
+          "value": 488879.80335993
+        },
+        "Round Rock": {
+          "region_id": "26857",
+          "value": 389450.5440270716
+        },
+        "Pflugerville": {
+          "region_id": "47080",
+          "value": 358097.7618253326
+        },
+        "Georgetown": {
+          "region_id": "45417",
+          "value": 414175.5176091776
+        },
+        "Cedar Park": {
+          "region_id": "44504",
+          "value": 451890.56351522607
+        },
+        "San Marcos": {
+          "region_id": "40738",
+          "value": 303153.617361251
+        },
+        "Leander": {
+          "region_id": "9602",
+          "value": 411734.6267365259
+        },
+        "Kyle": {
+          "region_id": "46076",
+          "value": 290448.57209053094
+        },
+        "Hutto": {
+          "region_id": "39088",
+          "value": 321345.64741556026
+        },
+        "Buda": {
+          "region_id": "16373",
+          "value": 344090.3015102137
+        },
+        "Bastrop": {
+          "region_id": "44051",
+          "value": 341471.819692383
+        },
+        "Taylor": {
+          "region_id": "34243",
+          "value": 273479.45905052224
+        },
+        "Liberty Hill": {
+          "region_id": "32490",
+          "value": 470491.05265006726
+        },
+        "Lakeway": {
+          "region_id": "46137",
+          "value": 729088.7486182415
+        }
+      },
+      "missing_cities": [
+        "Bee Cave"
+      ],
+      "missing_latest_values": [],
+      "errors": []
+    },
+    {
+      "file": "Metro_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+      "sha256": "2c0b396248f93cd4eca791bf65e3629af90aa9b2e1674ce2de575e10c4d35f6d",
+      "rows": 895,
+      "latest_period": "2026-10-31",
+      "cities": {},
+      "missing_cities": [
+        "Austin",
+        "Bastrop",
+        "Bee Cave",
+        "Buda",
+        "Cedar Park",
+        "Georgetown",
+        "Hutto",
+        "Kyle",
+        "Lakeway",
+        "Leander",
+        "Liberty Hill",
+        "Pflugerville",
+        "Round Rock",
+        "San Marcos",
+        "Taylor"
+      ],
+      "missing_latest_values": [],
+      "errors": []
+    },
+    {
+      "file": "Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "sha256": "3c46d2ca278c39a3d6d90ae369fa8178eda73587b4a1f4147db308f55ebd42a1",
+      "rows": 895,
+      "latest_period": "2026-10-31",
+      "cities": {},
+      "missing_cities": [
+        "Austin",
+        "Bastrop",
+        "Bee Cave",
+        "Buda",
+        "Cedar Park",
+        "Georgetown",
+        "Hutto",
+        "Kyle",
+        "Lakeway",
+        "Leander",
+        "Liberty Hill",
+        "Pflugerville",
+        "Round Rock",
+        "San Marcos",
+        "Taylor"
+      ],
+      "missing_latest_values": [],
+      "errors": []
+    },
+    {
+      "file": "Zip_zhvf_growth_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "sha256": "5514263f3ae1f01f48748a691157526035cecfbfac108a7ea200cc2d04b202d2",
+      "rows": 23392,
+      "latest_period": "2027-10-31",
+      "cities": {},
+      "missing_cities": [
+        "Austin",
+        "Bastrop",
+        "Bee Cave",
+        "Buda",
+        "Cedar Park",
+        "Georgetown",
+        "Hutto",
+        "Kyle",
+        "Lakeway",
+        "Leander",
+        "Liberty Hill",
+        "Pflugerville",
+        "Round Rock",
+        "San Marcos",
+        "Taylor"
+      ],
+      "missing_latest_values": [],
+      "errors": []
+    }
+  ],
+  "blockers": [
+    "City condo/co-op ZHVI not uploaded",
+    "2024 ACS commute data not uploaded",
+    "2024 Gazetteer identifiers and coordinates not uploaded",
+    "Source download dates and exact URLs not recorded"
+  ],
+  "notes": [
+    "Metro files and ZIP forecasts are excluded from city-level matching.",
+    "Latest-column blanks remain null; older values are not substituted.",
+    "Raw uploads are unchanged. This report does not enable real-data matching."
+  ]
+}
